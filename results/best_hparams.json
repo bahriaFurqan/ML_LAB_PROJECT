@@ -1,0 +1,12 @@
+{
+  "model_cfg": {
+    "hidden": 128,
+    "n_blocks": 2,
+    "dropout": 0.3
+  },
+  "train_cfg": {
+    "lr": 0.0005
+  },
+  "val_macro_f1": 0.5359850325973742,
+  "use_history": true
+}

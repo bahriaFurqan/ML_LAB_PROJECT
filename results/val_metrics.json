@@ -1,0 +1,47 @@
+{
+  "val_metrics": {
+    "accuracy": 0.5679808667922888,
+    "balanced_accuracy": 0.5428140688762957,
+    "macro_f1": 0.5369890962400864,
+    "weighted_f1": 0.5786113910857319,
+    "qwk": 0.6918454194726196,
+    "mae_classes": 0.5276126974923901,
+    "roc_auc_ovr": 0.7959322968544329
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "best_epoch": 84,
+  "member_best_epochs": [
+    84,
+    103,
+    73,
+    79,
+    73
+  ],
+  "best_val_macro_f1": 0.5369890962400864,
+  "train_cfg": {
+    "lr": 0.0005,
+    "weight_decay": 0.0001,
+    "batch_size": 1024,
+    "max_epochs": 150,
+    "patience": 15,
+    "label_smoothing": 0.05,
+    "grad_clip": 1.0
+  },
+  "model_cfg": {
+    "in_dim": 58,
+    "num_classes": 4,
+    "hidden": 128,
+    "n_blocks": 2,
+    "neck": 128,
+    "dropout": 0.3,
+    "neck_dropout": 0.2,
+    "head": "coral",
+    "residual": true
+  }
+}

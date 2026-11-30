@@ -1,0 +1,8 @@
+,rows
+raw_rows,169716
+raw_ids,3359
+after_drop_missing_target,141741
+after_drop_missing_oct,115332
+after_merge_same_day_scans,86234
+final_rows,86234
+final_ids,3212
